@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f3460">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Happy Birthday My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* App Background (Phone Frame Effect) */
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#000;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Mobile App Screen */
+.container{
+    position:relative;
+    width:100%;
+    max-width:420px;
+    min-height:100vh;
+    padding:20px 15px 40px 15px;
+    background: radial-gradient(circle at top, #1a1a2e, #0f3460);
+    color:white;
+    text-align:center;
+    overflow:hidden;
+    border-radius:30px;
+    box-shadow:0 0 40px rgba(0,0,0,0.8);
+}
+
+/* Stars */
+.star{position:absolute;width:2px;height:2px;background:white;animation:twinkle 2s infinite alternate;}
+@keyframes twinkle{from{opacity:0.2;}to{opacity:1;}}
+
+/* Sparkles */
+.sparkle{position:absolute;width:4px;height:4px;border-radius:50%;background:yellow;animation:sparkleMove 3s linear infinite;}
+@keyframes sparkleMove{from{transform:translateY(0);opacity:1;}to{transform:translateY(100vh);opacity:0;}}
+
+/* Shooting Stars */
+.shooting{position:absolute;width:2px;height:2px;background:white;animation:shoot 1s linear forwards;}
+@keyframes shoot{to{transform:translate(300px,300px);opacity:0;}}
+
+/* Glowing Title */
+h1{
+    font-size:2rem;
+    animation:glow 2s infinite alternate;
+    margin-bottom:10px;
+}
+@keyframes glow{from{text-shadow:0 0 8px #ff4e50;}to{text-shadow:0 0 25px #ffcc00;}}
+
+/* Typing */
+.typing{
+    border-right:2px solid white;
+    white-space:pre-wrap;
+    overflow:hidden;
+    width:0;
+    animation:typing 25s steps(350,end) forwards,blink 1s infinite;
+    font-size:0.95rem;
+    margin:0 auto;
+}
+@keyframes typing{to{width:100%;}}
+@keyframes blink{50%{border-color:transparent;}}
+
+/* Floating Hearts */
+.heart{position:absolute;bottom:-20px;font-size:16px;animation:floatHeart 6s linear infinite;text-shadow:0 0 8px pink;}
+@keyframes floatHeart{to{transform:translateY(-120vh);opacity:0;}}
+
+/* Balloons */
+.balloon{position:absolute;bottom:-90px;width:35px;height:50px;border-radius:50%;animation:float 10s infinite ease-in;}
+@keyframes float{0%{transform:translateY(0);}100%{transform:translateY(-120vh);}}
+
+/* Fireworks */
+.firework{position:absolute;width:3px;height:3px;border-radius:50%;background:white;pointer-events:none;animation:explode 1s ease-out forwards;}
+@keyframes explode{0%{transform:scale(1);opacity:1;}100%{transform:scale(3) translate(var(--x),var(--y));opacity:0;}}
+
+/* Buttons */
+button{
+    margin-top:12px;
+    padding:8px 15px;
+    border:none;
+    border-radius:25px;
+    background:#ff4e50;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+button:hover{transform:scale(1.05);background:#ffcc00;color:black;}
+
+#playMusicBtn{
+    background:#ff6b81;
+    box-shadow:0 0 10px #ff6b81;
+    animation:glowBtn 2s infinite alternate;
+}
+@keyframes glowBtn{from{box-shadow:0 0 10px #ff6b81;}to{box-shadow:0 0 20px #ffccd5;}}
+
+/* Modal */
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:10;
+}
+.modal-content{
+    background:white;
+    color:black;
+    padding:15px;
+    border-radius:18px;
+    text-align:center;
+    animation:pop 0.5s ease;
+    max-width:90%;
+}
+@keyframes pop{from{transform:scale(0);}to{transform:scale(1);}}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Happy Birthday, my precious babe ❤️
+ ❤️</h1>
+
+<div class="typing">
+Happy Birthday, my precious babe ❤️
+
+From the very first moment you came into my life, everything became more beautiful. My world suddenly had more color, my days had more meaning, and my heart found a happiness it never knew before. Your smile is like sunshine that brightens even my darkest moments, and your laughter is the sweetest melody my heart has ever heard.
+
+Today is not just another day — it is the day the most beautiful soul in the world was born. And I thank God every single day for bringing you into my life. You are not only my love, you are my peace, my inspiration, my safe place, and the reason my heart beats with so much joy.
+
+I wish I could give you the moon, the stars, and every beautiful thing in this universe, because that is exactly what you deserve. But until that day comes, I promise to give you something even more special — my heart, my loyalty, my care, and my endless love.
+
+No matter where life takes us, one thing will never change:  
+I will always be here loving you, supporting you, and cherishing every moment with you.
+
+Happy Birthday, my beautiful babe. May your life be filled with happiness, success, endless laughter, and all the love your heart can hold.
+
+Forever yours,  
+your eternal love, Noor — the one whose heart beats only for you 💖
+</div>
+
+<button onclick="showSurprise()">Open Your Heartfelt Surprise 🎁</button>
+<br>
+<button id="playMusicBtn">🎵 Tap to Play Your Romantic Song</button>
+
+</div>
+
+<!-- Balloons -->
+<div class="balloon" style="left:10%;background:#ff6b6b;"></div>
+<div class="balloon" style="left:30%;background:#feca57;"></div>
+<div class="balloon" style="left:50%;background:#48dbfb;"></div>
+<div class="balloon" style="left:70%;background:#1dd1a1;"></div>
+<div class="balloon" style="left:90%;background:#ff9ff3;"></div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+<div class="modal-content">
+<h2>My Babe👑</h2>
+<p>Every day I thank God for you. You are my dream come true. May your life be full of babe, and endless blessings. I love you ❤️💌</p>
+<button onclick="closeModal()">Close</button>
+</div>
+</div>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="https://orangefreesounds.com/wp-content/uploads/2024/06/Relaxing-instrumental-piano-music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="tapSound">
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8aa3a1eae6.mp3" type="audio/mpeg">
+</audio>
+<script>
+function showSurprise(){document.getElementById("modal").style.display="flex";}
+function closeModal(){document.getElementById("modal").style.display="none";}
+
+for(let i=0;i<120;i++){
+let star=document.createElement("div");
+star.className="star";
+star.style.top=Math.random()*100+"vh";
+star.style.left=Math.random()*100+"vw";
+document.body.appendChild(star);
+}
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},400);
+
+const music=document.getElementById("bgMusic");
+const tap=document.getElementById("tapSound");
+const playBtn=document.getElementById("playMusicBtn");
+music.volume=0.6;
+
+playBtn.addEventListener("click",()=>{
+tap.currentTime=0;
+tap.play().catch(()=>{});
+setTimeout(()=>{music.play().catch(()=>{});},400);
+playBtn.style.display="none";
+});
+</script>
+
+</body>
+</html>
